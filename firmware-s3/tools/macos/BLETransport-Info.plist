@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>local.agent-deck.s3-ble</string>
+<key>CFBundleName</key><string>Agent Deck Bluetooth Bridge</string>
+<key>NSBluetoothAlwaysUsageDescription</key><string>Connect your ESP32 Agent Deck when USB is disconnected, carrying its buttons, status and microphone to your local input bridge.</string>
+</dict></plist>

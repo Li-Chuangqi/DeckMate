@@ -1,0 +1,11 @@
+/build/
+/sdkconfig
+/sdkconfig.old
+/components/
+/.deps/
+/assets/*.rgb
+/assets/*.wasm
+/dependencies.lock
+/dist/
+/*-output.log
+/**/__pycache__/

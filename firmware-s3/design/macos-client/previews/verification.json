@@ -1,0 +1,158 @@
+{
+  "checks": [
+    "five persistent destinations",
+    "device content and connection visible",
+    "separate installed/opened/task/quota states",
+    "quota details retain source, window and resets",
+    "search empty state is actionable",
+    "expired quota is unknown, not a stale percentage",
+    "detected input tool and actual-shortcut intent are explicit",
+    "turning off auto-switch explains required action",
+    "voice preview never claims real microphone capture",
+    "voice test disabled without device",
+    "offline recovery path",
+    "bluetooth takeover uses matching glyph and wording",
+    "first run starts at device connection",
+    "voice setup is optional",
+    "first run links to pending permission guidance",
+    "no fake operating-system authorization dialog",
+    "standard settings shortcut",
+    "settings panes support arrow-key navigation",
+    "menu-bar extra is a menu",
+    "window can close while utility remains reachable",
+    "main window reopens",
+    "light text and status contrast at least 4.5:1",
+    "dark text and status contrast at least 4.5:1",
+    "dark increased-contrast text remains readable",
+    "all five destinations fit three preview widths",
+    "no JavaScript errors",
+    "no external service requests"
+  ],
+  "contrasts": {
+    "light": {
+      "text": "#1d1d1f",
+      "secondary": "#63636b",
+      "accent": "#0063d1",
+      "selection": "#dceaff",
+      "surface": "#fff",
+      "surface-alt": "#f7f7f9",
+      "good": "#18713b",
+      "good-bg": "#edf7f0",
+      "warning": "#925000",
+      "warning-bg": "#fff5e8",
+      "ratios": {
+        "body": 16.83,
+        "secondary": 5.95,
+        "secondaryOnCanvas": 5.56,
+        "accent": 5.67,
+        "selectedNavigation": 4.66,
+        "status": 5.53,
+        "warning": 5.78
+      }
+    },
+    "dark": {
+      "text": "#f2f2f5",
+      "secondary": "#b1b1ba",
+      "accent": "#94c5ff",
+      "selection": "#29405d",
+      "surface": "#2a2a2d",
+      "surface-alt": "#222225",
+      "good": "#80d8a0",
+      "good-bg": "#203a2b",
+      "warning": "#ffd194",
+      "warning-bg": "#443321",
+      "ratios": {
+        "body": 12.81,
+        "secondary": 6.72,
+        "secondaryOnCanvas": 7.46,
+        "accent": 7.97,
+        "selectedNavigation": 5.89,
+        "status": 7.2,
+        "warning": 8.5
+      }
+    }
+  },
+  "layouts": [
+    {
+      "width": 800,
+      "destination": "device",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 800,
+      "destination": "agents",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 800,
+      "destination": "voice",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 800,
+      "destination": "firmware",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 800,
+      "destination": "diagnostics",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 720,
+      "destination": "device",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 720,
+      "destination": "agents",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 720,
+      "destination": "voice",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 720,
+      "destination": "firmware",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 720,
+      "destination": "diagnostics",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 390,
+      "destination": "device",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 390,
+      "destination": "agents",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 390,
+      "destination": "voice",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 390,
+      "destination": "firmware",
+      "horizontalOverflow": false
+    },
+    {
+      "width": 390,
+      "destination": "diagnostics",
+      "horizontalOverflow": false
+    }
+  ],
+  "errors": [],
+  "externalRequests": [],
+  "limitations": [
+    "HTML interaction prototype, not a native macOS executable",
+    "Native VoiceOver, system font enlargement and live hardware integration need later verification"
+  ]
+}

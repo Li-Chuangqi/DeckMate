@@ -1,0 +1,724 @@
+[
+  {
+    "id": "codex",
+    "name": "Codex",
+    "category": "local",
+    "url": "https://developers.openai.com/codex/",
+    "icon": "openai",
+    "bundles": [
+      "com.openai.codex"
+    ],
+    "apps": [],
+    "cli": [
+      "codex"
+    ],
+    "task": "native",
+    "quota": "local",
+    "color": "65DCC4",
+    "eventBridge": true,
+    "quotaNote": "本机真实额度记录",
+    "iconSource": "openai.svg",
+    "iconNote": "与本机 com.openai.codex 应用图标一致的结形标志；替换 >_ CLI 图形"
+  },
+  {
+    "id": "workbuddy",
+    "name": "WorkBuddy",
+    "category": "local",
+    "url": "https://www.workbuddy.cn/",
+    "icon": "workbuddy",
+    "bundles": [
+      "com.tencent.workbuddy.mac"
+    ],
+    "apps": [],
+    "cli": [
+      "workbuddy"
+    ],
+    "task": "hook",
+    "quota": "external",
+    "color": "F1B876",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "grok",
+    "name": "Grok",
+    "category": "local",
+    "url": "https://grok.com/",
+    "icon": "grok",
+    "bundles": [
+      "com.anysphere.sand"
+    ],
+    "apps": [],
+    "cli": [
+      "grok"
+    ],
+    "task": "native",
+    "quota": "local",
+    "color": "BBA6FF",
+    "eventBridge": true,
+    "quotaNote": "本机真实额度记录"
+  },
+  {
+    "id": "deepseek-harness",
+    "name": "DeepSeek Harness",
+    "category": "local",
+    "url": null,
+    "icon": "dsh",
+    "bundles": [
+      "ai.deepseek.dsh.desktop"
+    ],
+    "apps": [],
+    "cli": [
+      "dsh"
+    ],
+    "task": "native",
+    "quota": "external",
+    "color": "6CA9FF",
+    "sourceNote": "本机已核验的安装应用；公开产品文档未确认",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "muse",
+    "name": "Muse",
+    "category": "local",
+    "url": null,
+    "icon": "muse",
+    "bundles": [
+      "com.meta.endo"
+    ],
+    "apps": [],
+    "cli": [
+      "muse"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "DDC572",
+    "sourceNote": "本机已核验的安装应用；公开产品文档未确认",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "claude",
+    "name": "Claude",
+    "category": "local",
+    "url": "https://code.claude.com/docs/en/overview",
+    "icon": "claude",
+    "bundles": [
+      "com.anthropic.claudefordesktop"
+    ],
+    "apps": [],
+    "cli": [
+      "claude"
+    ],
+    "task": "native",
+    "quota": "external",
+    "color": "D99A7E",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "cursor",
+    "name": "Cursor / Grok Build",
+    "category": "ide",
+    "url": "https://docs.grok.com/build/agents-window/hooks",
+    "icon": "cursor",
+    "bundles": [],
+    "apps": [
+      "Cursor",
+      "Grok Build"
+    ],
+    "cli": [
+      "cursor-agent"
+    ],
+    "task": "hook",
+    "quota": "external",
+    "color": "65DCC4",
+    "hookDocs": "https://docs.grok.com/build/agents-window/hooks",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量",
+    "aliases": [
+      "Cursor",
+      "Grok Build"
+    ]
+  },
+  {
+    "id": "copilot",
+    "name": "GitHub Copilot",
+    "category": "ide",
+    "url": "https://docs.github.com/en/copilot",
+    "icon": "copilot",
+    "bundles": [],
+    "apps": [],
+    "cli": [
+      "copilot"
+    ],
+    "task": "hook",
+    "quota": "external",
+    "color": "F1B876",
+    "hookDocs": "https://docs.github.com/en/copilot/reference/hooks-reference",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini",
+    "category": "local",
+    "url": "https://geminicli.com/docs/hooks/",
+    "icon": "gemini",
+    "bundles": [
+      "com.google.GeminiMacOS"
+    ],
+    "apps": [],
+    "cli": [
+      "gemini"
+    ],
+    "task": "hook",
+    "quota": "external",
+    "color": "BBA6FF",
+    "hookDocs": "https://geminicli.com/docs/hooks/reference/",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "antigravity",
+    "name": "Antigravity",
+    "category": "ide",
+    "url": "https://antigravity.google/",
+    "icon": "antigravity",
+    "bundles": [
+      "com.google.antigravity"
+    ],
+    "apps": [],
+    "cli": [
+      "antigravity"
+    ],
+    "task": "native",
+    "quota": "external",
+    "color": "6CA9FF",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "windsurf",
+    "name": "Devin Desktop",
+    "category": "ide",
+    "url": "https://windsurf.com/editor",
+    "icon": "windsurf",
+    "bundles": [],
+    "apps": [
+      "Windsurf",
+      "Devin Desktop"
+    ],
+    "cli": [],
+    "task": "external",
+    "quota": "external",
+    "color": "DDC572",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量",
+    "aliases": [
+      "Windsurf",
+      "Devin Desktop"
+    ]
+  },
+  {
+    "id": "kiro",
+    "name": "Kiro",
+    "category": "ide",
+    "url": "https://kiro.dev/docs/",
+    "icon": "kiro",
+    "bundles": [],
+    "apps": [
+      "Kiro"
+    ],
+    "cli": [
+      "kiro-cli"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "D99A7E",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "trae",
+    "name": "TRAE",
+    "category": "ide",
+    "url": "https://www.trae.ai/",
+    "icon": "trae",
+    "bundles": [],
+    "apps": [
+      "TRAE",
+      "Trae"
+    ],
+    "cli": [],
+    "task": "external",
+    "quota": "external",
+    "color": "65DCC4",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "opencode",
+    "name": "OpenCode",
+    "category": "cli",
+    "url": "https://opencode.ai/docs/",
+    "icon": "opencode",
+    "bundles": [],
+    "apps": [
+      "OpenCode",
+      "opencode"
+    ],
+    "cli": [
+      "opencode"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "F1B876",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "qwen-code",
+    "name": "Qwen Code",
+    "category": "cli",
+    "url": "https://github.com/QwenLM/qwen-code",
+    "icon": "qwen",
+    "bundles": [],
+    "apps": [],
+    "cli": [
+      "qwen"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "BBA6FF",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "kimi-code",
+    "name": "Kimi Code",
+    "category": "cli",
+    "url": "https://moonshotai.github.io/kimi-cli/",
+    "icon": "kimi",
+    "bundles": [],
+    "apps": [],
+    "cli": [
+      "kimi"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "6CA9FF",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "openclaw",
+    "name": "OpenClaw",
+    "category": "local",
+    "url": "https://docs.openclaw.ai/",
+    "icon": "openclaw",
+    "bundles": [],
+    "apps": [
+      "OpenClaw"
+    ],
+    "cli": [
+      "openclaw"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "DDC572",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "hermes",
+    "name": "Hermes Agent",
+    "category": "cli",
+    "url": "https://hermesagent.com/",
+    "icon": "hermesagent",
+    "bundles": [],
+    "apps": [],
+    "cli": [
+      "hermes"
+    ],
+    "task": "native",
+    "quota": "external",
+    "color": "D99A7E",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "goose",
+    "name": "Goose",
+    "category": "local",
+    "url": "https://goose-docs.ai/",
+    "icon": "goose",
+    "bundles": [],
+    "apps": [
+      "Goose",
+      "goose"
+    ],
+    "cli": [
+      "goose"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "65DCC4",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "aider",
+    "name": "Aider",
+    "category": "cli",
+    "url": "https://aider.chat/",
+    "icon": "aider",
+    "bundles": [],
+    "apps": [],
+    "cli": [
+      "aider"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "F1B876",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "cline",
+    "name": "Cline",
+    "category": "extension",
+    "url": "https://docs.cline.bot/",
+    "icon": "cline",
+    "bundles": [],
+    "apps": [],
+    "cli": [
+      "cline"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "BBA6FF",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "roo-code",
+    "name": "Roo Code",
+    "category": "extension",
+    "url": "https://docs.roocode.com/",
+    "icon": "roocode",
+    "bundles": [],
+    "apps": [],
+    "cli": [],
+    "task": "external",
+    "quota": "external",
+    "color": "6CA9FF",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "continue",
+    "name": "Continue",
+    "category": "extension",
+    "url": "https://docs.continue.dev/",
+    "icon": "continue",
+    "bundles": [],
+    "apps": [],
+    "cli": [
+      "cn"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "DDC572",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "junie",
+    "name": "Junie",
+    "category": "extension",
+    "url": "https://junie.jetbrains.com/",
+    "icon": "junie",
+    "bundles": [],
+    "apps": [],
+    "cli": [
+      "junie"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "D99A7E",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "factory",
+    "name": "Factory Droid",
+    "category": "cli",
+    "url": "https://docs.factory.com/",
+    "icon": "factory",
+    "bundles": [],
+    "apps": [],
+    "cli": [
+      "droid"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "65DCC4",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "amp",
+    "name": "Amp",
+    "category": "cli",
+    "url": "https://ampcode.com/",
+    "icon": "amp",
+    "bundles": [],
+    "apps": [],
+    "cli": [
+      "amp"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "F1B876",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "openhands",
+    "name": "OpenHands",
+    "category": "local",
+    "url": "https://docs.openhands.dev/",
+    "icon": "openhands",
+    "bundles": [],
+    "apps": [],
+    "cli": [
+      "openhands"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "BBA6FF",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "devin",
+    "name": "Devin Cloud",
+    "category": "cloud",
+    "url": "https://docs.devin.ai/api-reference/v1/sessions/list-sessions",
+    "icon": "devin",
+    "bundles": [],
+    "apps": [],
+    "cli": [],
+    "task": "external",
+    "quota": "external",
+    "color": "6CA9FF",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "replit",
+    "name": "Replit Agent",
+    "category": "cloud",
+    "url": "https://docs.replit.com/features/agent/overview",
+    "icon": "replit",
+    "bundles": [],
+    "apps": [],
+    "cli": [],
+    "task": "external",
+    "quota": "external",
+    "color": "DDC572",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "manus",
+    "name": "Manus",
+    "category": "cloud",
+    "url": "https://manus.im/",
+    "icon": "manus",
+    "bundles": [],
+    "apps": [],
+    "cli": [],
+    "task": "external",
+    "quota": "external",
+    "color": "D99A7E",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量",
+    "apiDocs": "https://open.manus.im/docs/v2/introduction"
+  },
+  {
+    "id": "perplexity",
+    "name": "Perplexity Computer",
+    "category": "cloud",
+    "url": "https://www.perplexity.ai/computer",
+    "icon": "perplexity",
+    "bundles": [],
+    "apps": [],
+    "cli": [],
+    "task": "external",
+    "quota": "external",
+    "color": "65DCC4",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "mimo",
+    "name": "MiMo",
+    "category": "local",
+    "url": "https://mimo.xiaomi.com/",
+    "icon": "xiaomimimo",
+    "bundles": [],
+    "apps": [
+      "MiMo",
+      "MiMo Desktop"
+    ],
+    "cli": [],
+    "task": "native",
+    "quota": "external",
+    "color": "F1B876",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "chatgpt-agent",
+    "name": "ChatGPT Agent",
+    "category": "cloud",
+    "url": "https://openai.com/index/introducing-chatgpt-agent/",
+    "icon": "openai",
+    "bundles": [],
+    "apps": [],
+    "cli": [],
+    "task": "external",
+    "quota": "external",
+    "color": "BBA6FF",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "qoder",
+    "name": "Qoder",
+    "category": "ide",
+    "url": "https://qoder.com/",
+    "icon": "qoder",
+    "bundles": [],
+    "apps": [
+      "Qoder"
+    ],
+    "cli": [
+      "qoder"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "6CA9FF",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "zed",
+    "name": "Zed Agent",
+    "category": "ide",
+    "url": "https://zed.dev/docs/ai/overview",
+    "icon": "zed",
+    "bundles": [],
+    "apps": [
+      "Zed"
+    ],
+    "cli": [
+      "zed"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "DDC572",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "warp",
+    "name": "Warp",
+    "category": "local",
+    "url": "https://docs.warp.dev/",
+    "icon": "warp",
+    "bundles": [],
+    "apps": [
+      "Warp"
+    ],
+    "cli": [],
+    "task": "external",
+    "quota": "external",
+    "color": "D99A7E",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "codebuddy",
+    "name": "CodeBuddy",
+    "category": "ide",
+    "url": "https://www.codebuddy.ai/",
+    "icon": "codebuddy",
+    "bundles": [],
+    "apps": [
+      "CodeBuddy"
+    ],
+    "cli": [
+      "codebuddy"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "65DCC4",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "mistral-vibe",
+    "name": "Mistral Vibe",
+    "category": "cli",
+    "url": "https://github.com/mistralai/mistral-vibe",
+    "icon": "mistral",
+    "bundles": [],
+    "apps": [],
+    "cli": [
+      "vibe"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "F1B876",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "pi",
+    "name": "Pi",
+    "category": "cli",
+    "url": "https://github.com/earendil-works/pi",
+    "icon": "pi",
+    "bundles": [],
+    "apps": [],
+    "cli": [
+      "pi"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "BBA6FF",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  },
+  {
+    "id": "augment",
+    "name": "Augment",
+    "category": "extension",
+    "url": "https://docs.augmentcode.com/",
+    "icon": "augment",
+    "bundles": [],
+    "apps": [],
+    "cli": [
+      "auggie"
+    ],
+    "task": "external",
+    "quota": "external",
+    "color": "6CA9FF",
+    "eventBridge": true,
+    "quotaNote": "需生产方提供真实额度；不从 token 消耗推算订阅余量"
+  }
+]

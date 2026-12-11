@@ -1,0 +1,8 @@
+{
+  "source": "ESP-IDF v6.0.1 examples/bluetooth/esp_hid_device/main",
+  "license": "Unlicense OR CC0-1.0",
+  "adaptations": [
+    "random passkey shown by S3 UI",
+    "advertising respects user mode"
+  ]
+}

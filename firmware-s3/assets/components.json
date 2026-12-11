@@ -1,0 +1,38 @@
+[
+  {
+    "id": "chengyu-jian",
+    "title": "成语笺",
+    "file": "w-chengyu-jian.wasm",
+    "sha256": "ea9966888cd7183a7cf8ad21ea9c286aa3ac8665689517d2626cae81e0e39702"
+  },
+  {
+    "id": "cozy-pop-stars",
+    "title": "消星星",
+    "file": "w-cozy-pop-stars.wasm",
+    "sha256": "a86b133d6d048da7d0a36b9f3d1ab8fc27bd659a1f354cee118cd04a6114fffc"
+  },
+  {
+    "id": "today-meal-menu",
+    "title": "今天吃点什么",
+    "file": "w-today-meal-menu.wasm",
+    "sha256": "71af957ac6e94816903e4c1134fe907eb246ca9c37567bcf438e88a506a96cd2"
+  },
+  {
+    "id": "wasm-2046",
+    "title": "2048",
+    "file": "w-wasm-2046.wasm",
+    "sha256": "7202dfb70ad76660024083eb0d135f5533a2a7ee2b1e80e3cec7e7f2b5c8fde1"
+  },
+  {
+    "id": "wasm-piano",
+    "title": "模拟琴键",
+    "file": "w-wasm-piano.wasm",
+    "sha256": "85feea978d59bb02914d103985e7ba51033c2677127cb370b72daf6ecee8bf2a"
+  },
+  {
+    "id": "xiangqi",
+    "title": "中国象棋",
+    "file": "w-xiangqi.wasm",
+    "sha256": "8fd3e078e281024c3594230322d2bcdb5ba9f93c6b5844546646d0a8913bd9a8"
+  }
+]

@@ -1,0 +1,37 @@
+MiSans embedded-font notice
+
+HachimiDock firmware uses glyph data rendered from Xiaomi MiSans Medium:
+- 16 px, 1 bpp font data in pet_p4_font_cn.c;
+- 32 px, 2 bpp font data, 199 glyphs, in pet_p4_font_cn_32.c.
+
+The optional bubble32-v1.fpk device resource contains 6,988 MiSans Medium
+glyphs rasterized at 32 px with 2-bit grayscale coverage. The bubble renderer
+also uses this face for 24 px body text with area downsampling.
+
+MiSans is provided by Xiaomi Inc. under the MiSans Font Intellectual Property
+License Agreement. Its license is separate from HachimiDock's own license.
+The existing MiSans attribution in THIRD_PARTY_NOTICES.md applies to this
+font identity; this notice explicitly identifies both embedded sizes.
+
+Official font source and embedding FAQ:
+https://hyperos.mi.com/font/zh/
+https://hyperos.mi.com/font/zh/faq/
+
+The unmodified official Agreement accompanies this notice as:
+MiSans-Font-License-Agreement.pdf
+
+Official Agreement source:
+https://hyperos.mi.com/font-download/MiSans%E5%AD%97%E4%BD%93%E7%9F%A5%E8%AF%86%E4%BA%A7%E6%9D%83%E8%AE%B8%E5%8F%AF%E5%8D%8F%E8%AE%AE.pdf
+
+The desktop application additionally bundles the unmodified official
+MiSans/woff2/MiSans-Medium.woff2 from https://hyperos.mi.com/font-download/MiSans.zip
+(4,942,368 bytes) for computer-rendered device text bitmaps. It is installed
+with the desktop application, not uploaded as a device font pack. The same
+accompanying official Agreement applies to this font file.
+
+Original OTF/TTF font files are not included. Embedded glyph data is supplied
+as part of the firmware, not as a standalone font product. Retain the MiSans
+attribution, accompanying Agreement and existing third-party notices when
+redistributing this package.
+
+Agent Desk S3 square variant additionally embeds locally rasterized MiSans Demibold: 24 px, 1 bpp CJK/body font, and 28 px, 1 bpp UI-state subset. These are firmware-integrated glyph data, not a standalone font product. The same MiSans Agreement and attribution apply.

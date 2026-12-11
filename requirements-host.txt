@@ -1,0 +1,8 @@
+# Versions used by the locally validated Python 3.12 bridge build.
+pyserial==3.5
+cryptography==46.0.7
+cffi==2.1.1
+pycparser==3.12
+websockets==17.3
+certifi==2026.10.23
+typing_extensions==4.16.0

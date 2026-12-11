@@ -1,0 +1,8 @@
+cmake_minimum_required(VERSION 3.16)
+set(IDF_TARGET esp32s3)
+set(PROJECT_VER "0.6.5-smooth-scroll")
+set(COMPONENTS main espressif__esp-dsp espressif__dl_fft)
+set(EXTRA_COMPONENT_DIRS "${CMAKE_CURRENT_LIST_DIR}/ports")
+include($ENV{IDF_PATH}/tools/cmake/project.cmake)
+project(hachimodock_s3)
+spiffs_create_partition_image(storage "${CMAKE_CURRENT_LIST_DIR}/assets" FLASH_IN_PROJECT)

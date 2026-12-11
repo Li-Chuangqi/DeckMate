@@ -1,0 +1,33 @@
+# Build outputs and development dependencies
+**/build/
+**/components/
+**/.deps/
+**/dist/
+**/node_modules/
+.venv/
+**/__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+*.app/
+*.dmg
+*.dSYM/
+# Local configuration, credentials and hardware backups
+.env
+.env.*
+!.env.example
+**/controller.json
+**/lan.json
+**/pairing.json
+**/voice-input.json
+*.pem
+*.key
+*.p12
+*.mobileprovision
+*.bin
+**/sdkconfig
+**/sdkconfig.old
+**/dependencies.lock
+# Regenerated device storage assets
+/firmware-s3/assets/*.rgb
+/firmware-s3/assets/*.wasm

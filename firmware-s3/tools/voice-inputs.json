@@ -1,0 +1,6 @@
+[
+ {"id":"doubao","name":"豆包输入法","bundles":["com.bytedance.inputmethod.doubaoime"],"names":["DoubaoIme","豆包输入法"],"requiresSource":true,"shortcutAdapter":"doubao","url":"https://shurufa.doubao.com/"},
+ {"id":"wechat","name":"微信输入法","bundles":["com.tencent.inputmethod.wetype"],"names":["WeType","微信输入法"],"requiresSource":true,"shortcutAdapter":null,"url":"https://z.weixin.qq.com/"},
+ {"id":"bage","name":"网易叭哥说","bundles":[],"names":["网易叭哥说","叭哥说","BageShuo"],"requiresSource":false,"shortcutAdapter":null,"url":"https://bug.youdao.com/"},
+ {"id":"typeless","name":"Typeless","bundles":[],"names":["Typeless"],"requiresSource":false,"shortcutAdapter":null,"url":"https://www.typeless.com/help/quickstart/settings"}
+]

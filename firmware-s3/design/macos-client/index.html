@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Agent Deck · macOS 界面设计</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='7' y='2' width='18' height='28' rx='5' fill='%23222224'/%3E%3Crect x='10' y='6' width='12' height='15' rx='2' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <div class="desktop-menu" aria-label="应用菜单预览">
+    <div class="menus"><span class="desktop-mark" aria-hidden="true">◆</span><button data-action="app-menu" class="app-name">Agent Deck</button><button data-action="window-menu">窗口</button><button data-action="help">帮助</button></div>
+    <div class="system-items"><button id="tray-button" data-action="tray" aria-label="打开 Agent Deck 菜单栏菜单" aria-expanded="false"></button><span id="desktop-date">12月9日 周三 09:41</span></div>
+  </div>
+  <div class="preview-bar"><div><span class="preview-dot"></span><strong>macOS 客户端</strong><span class="preview-label">交互设计 · 示例数据</span></div><div class="preview-actions"><label for="scenario">连接场景</label><select id="scenario"><option value="usb">USB 已连接</option><option value="ble">蓝牙已接管</option><option value="offline">设备未连接</option><option value="stale">额度待刷新</option></select><button data-action="onboarding">首次使用</button></div></div>
+  <div class="workspace">
+    <section class="app-window" id="app-window" aria-label="Agent Deck 主窗口">
+      <header class="titlebar"><div class="window-controls" aria-label="窗口控制预览"><button class="close" data-action="close-window" aria-label="关闭主窗口"></button><button class="minimize" data-action="close-window" aria-label="收起主窗口"></button><button class="zoom" data-action="zoom" aria-label="切换窗口大小"></button></div><button class="icon-button sidebar-toggle" data-action="sidebar" aria-label="显示或隐藏侧边栏"></button><span class="window-title">Agent Deck</span><span class="local-note">在这台 Mac 上运行</span></header>
+      <div class="window-body">
+        <aside class="sidebar" id="sidebar"><div class="sidebar-product"><span class="deck-mark" aria-hidden="true"></span><div><strong>Agent Deck</strong><span>你的桌面设备</span></div></div><nav aria-label="主导航" id="navigation"></nav><div class="sidebar-status"><span class="connection-dot"></span><span id="sidebar-connection">USB 已连接</span></div></aside>
+        <main id="main" tabindex="-1"></main>
+      </div>
+    </section>
+    <div id="closed-window" hidden><span class="deck-mark large"></span><h1>Agent Deck 仍在后台运行</h1><p>从菜单栏查看设备状态，或重新打开窗口。</p><button class="primary" data-action="open-window">打开 Agent Deck</button></div>
+  </div>
+  <div class="preview-footer"><span>轻量常驻，按需打开。</span><span>此原型不连接设备、不录音、不申请系统权限。</span></div>
+  <div id="tray-menu" class="native-menu" role="menu" aria-label="Agent Deck 菜单" hidden></div>
+  <div id="app-menu" class="native-menu" role="menu" aria-label="Agent Deck 应用菜单" hidden></div>
+  <dialog id="sheet" aria-labelledby="sheet-title"></dialog>
+  <div id="announcer" class="sr-only" aria-live="polite"></div>
+  <div id="preview-message" class="preview-message" role="status" hidden></div>
+</body>
+</html>
