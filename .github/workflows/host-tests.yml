@@ -1,0 +1,105 @@
+# Host tests for pull requests and pushes to main.
+# This workflow is read-only and does not sign, notarize, or publish artifacts.
+name: Host tests
+
+on:
+  pull_request:
+  push:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+jobs:
+  host-tests:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Set up Node 24
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Install host toolchain
+        run: |
+          set -euo pipefail
+          sudo apt-get update
+          sudo apt-get install -y clang unzip
+          clang_major="$(clang -dumpversion | cut -d. -f1)"
+          sudo apt-get install -y "libclang-rt-${clang_major}-dev"
+          python3 -m pip install --upgrade pip
+          python3 -m pip install -r requirements-host.txt
+          echo "clang: $(clang --version | head -n 1)"
+          echo "node: $(node --version)"
+          echo "python: $(python3 --version)"
+          echo "int main(void){return 0;}" | clang -fsanitize=address,undefined -x c - -o /tmp/asan-smoke
+          /tmp/asan-smoke
+
+      - name: Fetch pinned cJSON for C state tests
+        run: bash .github/scripts/fetch-cjson.sh
+
+      - name: List checks this job does not run
+        run: |
+          set -euo pipefail
+          cat <<'EOF'
+          本工作流运行 firmware-s3/tools/test.sh 中、不需要完整 ESP-IDF 和真实设备的主机测试：
+          - C：state_test、touch_test、adpcm_test（clang ASan/UBSan）
+          - Node：tools/*.test.cjs
+          - Python：tests/test_*.py（需要 pyserial、cryptography 等主机依赖）
+
+          下列项目本次明确不运行，原因如下：
+          - ESP-IDF 固件构建（firmware-s3/build.sh）：需要 ESP-IDF 6.0.1、完整 components 缓存和交叉编译工具链。
+          - 其余固件组件准备（LVGL、LCD、触摸、音频依赖、WAMR、素材）：主机状态测试只需要固定版本 cJSON 1.7.19~2。
+          - Mac 客户端构建与启动检查（build-mac-client.py、check-mac-client.py）：需要 Apple Silicon、Xcode 和 macOS 14.2+。
+          - 原生辅助工具编译（build-macos-tools.sh）：需要 xcrun/swiftc 和 macOS SDK。
+          - 实机检查（check_device.py、check_audio.py、check_services.py）：需要已连接的 ESP32-S3 设备。
+          - Developer ID 签名、Apple 公证和密钥相关步骤：本仓库当前流程未纳入自动测试，且本工作流权限为只读。
+          - tests/test_voice_inputs.py 中的 test_key_helper_dry_run_validates_and_releases_custom_binding：
+            依赖 firmware-s3/build/host-tools/agent-voice-key。该二进制由 macOS 工具链生成；Linux CI 上测试会按原测试代码 skip。
+            下一步会核对该 skip，不会把它当成已通过的原生辅助工具验收。
+          EOF
+
+      - name: Run host tests
+        run: bash firmware-s3/tools/test.sh
+
+      - name: Report skipped Python tests
+        run: |
+          set -euo pipefail
+          cd firmware-s3
+          python3 -m unittest discover -s tests -p 'test_*.py' -v > /tmp/python-host-tests.log 2>&1
+          cat /tmp/python-host-tests.log
+          helper="build/host-tools/agent-voice-key"
+          skipped="$(grep -E 'skipped ' /tmp/python-host-tests.log || true)"
+          if [[ -n "$skipped" ]]; then
+            echo "Skipped Python tests:"
+            echo "$skipped"
+          else
+            echo "Skipped Python tests: none"
+          fi
+          if [[ ! -e "$helper" ]]; then
+            echo "Native helper $helper is absent on this Linux runner."
+            echo "Expected skip: test_key_helper_dry_run_validates_and_releases_custom_binding (native helper not built)"
+            if ! grep -Fq "test_key_helper_dry_run_validates_and_releases_custom_binding" /tmp/python-host-tests.log; then
+              echo "Expected native helper test was not reported." >&2
+              exit 1
+            fi
+            unexpected="$(echo "$skipped" | grep -Fv "test_key_helper_dry_run_validates_and_releases_custom_binding" | grep -F "skipped" || true)"
+            if [[ -n "$unexpected" ]]; then
+              echo "Unexpected skipped Python tests:" >&2
+              echo "$unexpected" >&2
+              exit 1
+            fi
+          elif echo "$skipped" | grep -Fq "skipped"; then
+            echo "Native helper is present, but Python tests still skipped:" >&2
+            echo "$skipped" >&2
+            exit 1
+          fi

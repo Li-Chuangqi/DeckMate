@@ -73,6 +73,8 @@ bash firmware-s3/tools/test.sh
   "$PWD/dist/DeckMate.app" --output /tmp/deckmate-startup-validation.json
 ```
 
+拉取请求和推送到 `main` 时，GitHub Actions 会在 Ubuntu 上运行主机测试，见 [`.github/workflows/host-tests.yml`](.github/workflows/host-tests.yml)。该工作流只读取仓库内容，不构建 ESP-IDF 固件，也不构建、签名或公证 Mac 客户端。未能在 Linux CI 运行的项目会在工作流日志中列出。
+
 本仓库不包含本机账号、凭据、配对文件、录音、Flash 备份、日志或开发构建产物。
 
 ## 来源与许可
